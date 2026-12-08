@@ -4,7 +4,7 @@
 Building scalable systems & AI-powered features
 
 **Focus**  
-Enterprise • Cloud Native • Distributed Systems • AI
+Enterprise • Cloud Native • Distributed Systems • AI Agents
 
 **Stack**  
 TypeScript • Java • Rust • Python  
